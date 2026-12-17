@@ -1,5 +1,7 @@
 # Biologia para o ENEM
 
+![Página inicial de Biologia para o ENEM](./portfolio-preview.png)
+
 Uma plataforma de revisão de Biologia que aproxima os conceitos da matéria de situações do cotidiano. Os assuntos são organizados por tema e prioridade, com exemplos e recursos visuais para tornar o estudo mais claro.
 
 ## Funcionalidades
